@@ -35,7 +35,13 @@ Una vez conectados al servidor aparecera una ventana a la que tendremos que ingr
 
 Una vez logeados podremos seleccionar archivos para enviar
 
+
+
 se selecciona el archivo que se quiere enviar y listo.
+
+![ClienteFTP 8_7_2020 14_25_59](https://user-images.githubusercontent.com/37676810/86966940-26f99e80-c127-11ea-9534-3ed09d9332b3.png)
+
+
 
 ![image](https://user-images.githubusercontent.com/37676810/86966182-f2391780-c125-11ea-8e61-54b66458f6a9.png)
 
@@ -43,5 +49,7 @@ Ahora en la tabla que tenemos se visualizara el archivo enviado
 
 ![image](https://user-images.githubusercontent.com/37676810/86966209-ff560680-c125-11ea-8b26-5840b6eb953f.png)
 
+Para descargar procederemos a seleccionar el archivo en la tabla y nos lo descargara en el escritorio
 
+![ClienteFTP 8_7_2020 14_30_32](https://user-images.githubusercontent.com/37676810/86967394-d0d92b00-c127-11ea-862d-974cd74e79dc.png)
 
